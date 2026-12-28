@@ -10,16 +10,17 @@ pipeline {
             }
         }
 
-        stage('Environment Check') {
-            steps {
-                echo 'Checking Java'
-                bat 'java -version'
+	stage('Environment Check') {
+		steps {
+			echo 'Checking Java'
+			bat 'java -version'
 
-                echo 'Checking Docker'
-                bat 'docker --version'
-                bat 'docker info'
-            }
-        }
+			echo 'Checking Docker'
+			bat '"C:\\Users\\abhij\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" --version'
+
+			bat '"C:\\Users\\abhij\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" info'
+		}
+	}
 
         stage('Build') {
             steps {
