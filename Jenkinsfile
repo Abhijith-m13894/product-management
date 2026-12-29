@@ -48,7 +48,7 @@ pipeline {
 
                 withCredentials([
                     string(
-                        credentialsId: 'db-password',
+                        credentialsId: 'DB_PASSWORD',
                         variable: 'DB_PASSWORD'
                     )
                 ]) {
