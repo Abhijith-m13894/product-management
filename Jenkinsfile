@@ -24,10 +24,11 @@ pipeline {
 		}
 	}
 
-        stage('Build') {
-            steps {
-                echo 'Source code checkout and environment checks completed.'
-            }
-        }
+	stage('Build & Test') {
+		steps {
+			echo 'Building and testing the application using Maven'
+			bat '"C:\\Development\\apache-maven\\bin\\mvn.cmd" clean verify'
+		}
+	}
     }
 }
