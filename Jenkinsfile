@@ -20,7 +20,7 @@ pipeline {
 			bat '"C:\\Users\\abhij\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" info'
 			
 			echo 'Checking Maven'
-			bat 'mvn -version'
+			bat '"C:\\Development\\apache-maven\\bin\\mvn.cmd" -version'
 		}
 	}
 
