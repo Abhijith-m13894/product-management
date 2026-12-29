@@ -30,5 +30,13 @@ pipeline {
 			bat '"C:\\Development\\apache-maven\\bin\\mvn.cmd" clean verify'
 		}
 	}
+	
+	stage('Docker Image Build') {
+    steps {
+        echo 'Building Docker image'
+
+        bat '"C:\\Users\\abhij\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t product-management-api:1.0 .'
+		}
+	}
     }
 }
